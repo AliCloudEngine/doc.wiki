@@ -1,4 +1,4 @@
-ACE Quick Start of Java
+Quick Start of Java
 =======================
 
 本开发手册以一个名为`Hello ACE`的工程为例，详细介绍基于`ACE`的`Java Web`应用开发和部署过程。
@@ -20,9 +20,9 @@ ACE Quick Start of Java
 创建项目
 =======================
 
-1. ACE的Java应用程序使用标准的JSP & Servlet在容器中运行，对外提供网络服务，用户可以使用任意开发工具进行创建。
+1. `ACE`的`Java`应用程序使用标准的`JSP` & `Servlet`在容器中运行，对外提供网络服务，用户可以使用任意开发工具进行创建。
 1. 配置工程的依赖包  
-在示例工程中，使用maven进行依赖管理，请在pom.xml中添加ACE仓库地址：<http://acesdk.github.io/repo>  
+在示例工程中，使用maven进行依赖管理，请在`pom.xml`中添加ACE仓库地址：<http://acesdk.github.io/repo>  
 ```xml
 <project>
     <repositories>
@@ -34,7 +34,7 @@ ACE Quick Start of Java
     </repositories>
 <project>
 ```  
-如果使用其他云产品，请在pom.xml添加相应SDK依赖：  
+如果使用其他云产品，请在`pom.xml`添加相应`SDK`的依赖：  
 ```xml
 <dependency>
       <groupId>com.alibaba.appengine</groupId>
@@ -51,25 +51,25 @@ Web服务开发
 使用Servlet & JSP
 ---------------------------
 
-和普通Java Web应用一样。
+和普通`Java Web`应用一样。
 
 完整示例见：[ace-java-demo](https://github.com/AliCloudEngine/ace-java-demo)工程的
 
-- JSP：[HelloAce.jsp](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/webapp/HelloAce.jsp)
-- Servlet：[HelloAce.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/HelloAce.java)
+- `JSP`：[HelloAce.jsp](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/webapp/HelloAce.jsp)
+- `Servlet`：[HelloAce.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/HelloAce.java)
 - [web.xml](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/webapp/WEB-INF/web.xml)
 
 使用web框架
 ---------------------------
 
-ACE不限制用户使用主流Web框架（如：Spring、hibernate、struts等）进行开发，使用方式请用户参考相关框架的官方文档。
+`ACE`不限制用户使用主流`Web`框架（如：`Spring`、`hibernate`、`struts`等）进行开发，使用方式请用户参考相关框架的官方文档。
 
 标识静态资源（推荐）
 ---------------------------
 
-为了提供请求的响应效率，ACE支持将静态资源类文件（如js、css、jpg等）标识出来单独处理。
+为了提供请求的响应效率，`ACE`支持将静态资源类文件（如`js`、`css`、`jpg`等）标识出来单独处理。
 
-例如：对于样式表文件demo.css，希望作为静态文件处理。请在`ace4j-meta.xml`文件中添加以下配置：
+例如：对于样式表文件`demo.css`，希望作为静态文件处理。请在`ace4j-meta.xml`文件中添加以下配置：
 
 ```xml
 <resource include="/css/demo.css">
@@ -82,12 +82,13 @@ ACE不限制用户使用主流Web框架（如：Spring、hibernate、struts等�
 使用RDS服务（数据库）
 ---------------------------
 
-1. 开通RDS服务，方式如下：
-    1. 通过阿里云官网购买独享型的RDS实例；
-    2. 使用ACE免费提供的共享型MySQL实例；
-1. 通过RDS用户控制台获取RDS实例的外连接地址、用户和密码。（假设库名为`ace_demo`，用户名为`ace_demo_user`，密码为`ace_demo_pw`）  
+1. 开通`RDS`服务，方式如下：
+    1. 通过阿里云官网购买独享型的`RDS`实例；
+    2. 使用`ACE`免费提供的共享型`MySQL`实例；
+1. 通过`RDS`用户控制台获取`RDS`实例的外连接地址、用户和密码。（假设库名为`ace_demo`，用户名为`ace_demo_user`，密码为`ace_demo_pw`）  
 [[rds-create.png]]
-1. 设置数据库配置，以datasource为例：   
+1. 设置数据库配置，以`datasource`为例：
+
 ```bash
 database.driverClassName=com.mysql.jdbc.Driver
 database.url=jdbc:mysql://acedemo.mysql.rds.aliyuncs.com:3306/ace_demo
@@ -98,22 +99,25 @@ database.password=ace_demo_pw
 使用Cache服务(缓存)
 ---------------------------
 
-1. 通过管理控制台创建一个命名空间（假设命名空间名称为`ocsDemo`）  
+通过管理控制台创建一个命名空间（假设命名空间名称为`ocsDemo`）  
 [[cache-create.png]]
-1. 在代码中获取OCS Client（相应代码在servlet类HelloAce中），通过Client操作命名空间，进行数据存取。  
+
+在代码中获取`Cache Client`（相应代码在`servlet`类`HelloAce`中），通过`Client`操作命名空间，进行数据存取。
+
 ```java
 CacheService cacheService = CacheServiceFactory.getCacheService();
 String key = "key1";
 String value = "cache-value";
 cacheService.put(key, value);
 String get = (String) cacheService.get(key);
-```  
+```
+
 完整示例见： [CacheServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/service/CacheServiceDemo.java)
 
 使用Store服务(存储)
 ---------------------------
 
-在代码中获取OSS Client，通过Client创建OSS bucket，进行数据存取。
+在代码中获取`Store Client`，通过`Client`创建`Store`实例，进行数据存取。
 
 ```java
 StoreService storeService = StoreServiceFactory.getStoreService();
@@ -127,9 +131,9 @@ String getText = storeService.getTextFile("/test.txt");
 上传部署应用
 ---------------------------
 
-本地调试和模拟运行通过后，就可以把.war文件上传ACE并执行部署了:
+本地调试和模拟运行通过后，就可以把`war`文件上传`ACE`并执行部署了:
 
-1. 打开ACE的管理控制台（需要以aliyun账号登录）：<http://ace.console.aliyun.com>  
+1. 打开`ACE`的管理控制台（需要以`aliyun`账号登录）：<http://ace.console.aliyun.com>  
 输入您收到的邀请码  
 [[invite-code.png]]
 1. 创建APP  
@@ -146,7 +150,8 @@ String getText = storeService.getTextFile("/test.txt");
 使用日志服务
 ---------------------------
 
-1. 配置`log4j.properties`文件。  
+### 1. 配置`log4j.properties`文件
+
 ```bash
 # This is the configuring for logging displayed in the Application Server
 log4j.rootLogger = DEBUG,ace4jOlsLocalAppender
@@ -155,9 +160,12 @@ log4j.appender.ace4jOlsLocalAppender=com.ace4j.openservices.ace4j.sdk.log4j.Ace4
 log4j.appender.ace4jOlsLocalAppender.layout=org.apache.log4j.PatternLayout
 log4j.appender.ace4jOlsLocalAppender.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss,SSS}%-5p[%-c]%m%n
 log4j.appender.ace4jOlsLocalAppender.Threshold=DEBUG
-```  
+```
+
 完整示例见： [log4j.properties](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/resources/log4j.properties)
-1. 在代码中输出日志类。
+
+### 2. 在代码中输出日志类
+
 ```java
 logger.debug("log debug: Hello Ace!");
 logger.warn("log warn: Hello Ace!");
@@ -166,7 +174,12 @@ logger.error("log error: Hello Ace!");
 
 System.out.println("system out: Hello Ace!");
 System.err.println("system err: Hello Ace!");
-```  
+```
+
 完整示例见： [LogServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/service/LogServiceDemo.java)
-1. 通过管理控制台可以查看到应用输出日志，也可以进行下载。注意：可能会有10秒到2分钟的延迟。  
+
+### 3. 通过管理控制台可以查看到应用输出日志，也可以进行下载
+
+注意：可能会有10秒到2分钟的延迟。  
+
 [[view-log.png]]
