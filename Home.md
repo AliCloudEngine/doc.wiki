@@ -14,7 +14,7 @@ ACE使用文档
 ----------------------
 
 - [发到邮件列表](http://ace.60003.x6.nabble.com/) （[nabble](http://www.nabble.com/)提供）
-  - 点击【选项】-【通过电子邮箱发布】（即[这个页面](http://ace.60003.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=1http://ace.60003.x6.nabble.com/template/NamlServlet.jtp?macro=subscribe&node=1)），来获得这个邮件列表的地址来发布信息。
+  - 点击【选项】-【通过电子邮箱发布】（即[这个页面](http://alibaba-cloud-engine-ace.60003.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=1)），来获得这个邮件列表的地址来发布信息。
   - 点击【选项】-【通过邮件订阅】（即[这个页面](http://ace.60003.x6.nabble.com/template/NamlServlet.jtp?macro=subscribe&node=1)），来订阅这个邮件列表。
   - 可以通过邮件或是[论坛界面](http://ace.60003.x6.nabble.com/)来发布和查看信息。
 - [阿里云论坛](http://bbs.yunos.com/thread.php?fid=50)
