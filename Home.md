@@ -3,7 +3,7 @@ ACE使用文档
 
 `Alibaba Cloud Engine`（即**阿里巴巴云引擎**，简称`ACE`），是阿里云历经多年研发，于2013年7月推出的一款基于弹性计算平台的web应用运行环境，能够提供应用的线性伸缩、动态扩容以及多种相关服务。
 
-更多关于`ACE`的介绍参见阿里云官网上说明：
+更多关于`ACE`的介绍参见阿里云官网上的说明：
 
 - [ACE整体介绍](http://help.aliyun.com/manual?spm=0.0.0.0.fzFTk1&helpId=179)
 - [ACE的应用模板移植](http://help.aliyun.com/manual?spm=0.0.0.0.k735Mv&helpId=311)
@@ -19,12 +19,12 @@ ACE使用文档
 问题反馈
 ----------------------
 
-文档还在待续完善中，如有关于ACE的问题欢迎反馈：
+`ACE`和这个文档还在待续完善中，如有关于ACE的任何问题欢迎反馈：
 
-- 发到[邮件列表](http://ace.60003.x6.nabble.com/) （[nabble](http://www.nabble.com/)提供）
+- 发到[邮件列表](http://ace.60003.x6.nabble.com/) （Powered by [nabble](http://www.nabble.com/)）
   - 点击【选项】-【通过电子邮箱发布】（即[这个页面](http://alibaba-cloud-engine-ace.60003.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=1)），来获得这个邮件列表的地址来发布信息。
   - 点击【选项】-【通过邮件订阅】（即[这个页面](http://ace.60003.x6.nabble.com/template/NamlServlet.jtp?macro=subscribe&node=1)），来订阅这个邮件列表。
   - 可以通过邮件或是[论坛界面](http://ace.60003.x6.nabble.com/)来发布和查看信息。
-- 通过[来往](http://www.laiwang.com/)群，二维码如下：  
+- 通过[来往](http://www.laiwang.com/)群。用来往扫下面的二维码即可加入：  
 [[ace-laiwang-2dimension-code.png|width=256px]]
-- [阿里云论坛](http://bbs.yunos.com/thread.php?fid=50)
+- 通过[阿里云论坛](http://bbs.yunos.com/thread.php?fid=50)
