@@ -1,18 +1,19 @@
-手册说明
+ACE Quick Start of Java
 =======================
 
-本开发手册以一个名为Hello ACE 的工程为例，详细介绍基于ACE的Java Web应用开发和部署过程。
+本开发手册以一个名为`Hello ACE`的工程为例，详细介绍基于`ACE`的`Java Web`应用开发和部署过程。
+
 演示内容：
 
-1. 基于JSP & Servlet提供网络服务
+1. 基于`JSP` & `Servlet`提供网络服务
 1. 数据持久化
 1. 静态文件访问
-1. 在ACE中使用阿里云其他产品
+1. 在`ACE`中使用阿里云其他产品
 
 本地开发环境准备
 =======================
 
-1. 下载ACE的本地应用容器，解压到本地
+1. 下载`ACE`的本地应用容器，解压到本地
 1. 安装`JDK`，推荐`1.6+`
 1. 安装maven，推荐`2.2.1`。以下示例工程都以maven为项目构建和管理工具。
 
@@ -86,7 +87,7 @@ ACE不限制用户使用主流Web框架（如：Spring、hibernate、struts等�
     2. 使用ACE免费提供的共享型MySQL实例；
 1. 通过RDS用户控制台获取RDS实例的外连接地址、用户和密码。（假设库名为`ace_demo`，用户名为`ace_demo_user`，密码为`ace_demo_pw`）  
 [[rds-create.png]]
-2. 设置数据库配置，以datasource为例：   
+1. 设置数据库配置，以datasource为例：   
 ```bash
 database.driverClassName=com.mysql.jdbc.Driver
 database.url=jdbc:mysql://acedemo.mysql.rds.aliyuncs.com:3306/ace_demo
@@ -145,8 +146,8 @@ String getText = storeService.getTextFile("/test.txt");
 使用日志服务
 ---------------------------
 
-1. 配置log4j.properties文件。  
-```java
+1. 配置`log4j.properties`文件。  
+```bash
 # This is the configuring for logging displayed in the Application Server
 log4j.rootLogger = DEBUG,ace4jOlsLocalAppender
 #ace4j log appender
