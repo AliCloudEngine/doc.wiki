@@ -56,7 +56,7 @@ Web服务开发
 完整示例见：[ace-java-demo](https://github.com/AliCloudEngine/ace-java-demo)工程的
 
 - `JSP`：[HelloAce.jsp](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/webapp/HelloAce.jsp)
-- `Servlet`：[HelloAce.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/HelloAce.java)
+- `Servlet`：[HelloAce.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/HelloAce.java)
 - [web.xml](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/webapp/WEB-INF/web.xml)
 
 使用web框架
@@ -112,7 +112,7 @@ cacheService.put(key, value);
 String get = (String) cacheService.get(key);
 ```
 
-完整示例见： [CacheServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/service/CacheServiceDemo.java)
+完整示例见： [CacheServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/CacheServiceDemo.java)
 
 使用Store服务(存储)
 ---------------------------
@@ -126,7 +126,7 @@ storeService.saveTextFile(testText, "/test.txt");
 String getText = storeService.getTextFile("/test.txt");
 ```
 
-完整示例见： [StoreServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/service/StoreServiceDemo.java)
+完整示例见： [StoreServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/StoreServiceDemo.java)
 
 上传部署应用
 ---------------------------
@@ -176,7 +176,7 @@ System.out.println("system out: Hello Ace!");
 System.err.println("system err: Hello Ace!");
 ```
 
-完整示例见： [LogServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/com/alibaba/ace/demo/service/LogServiceDemo.java)
+完整示例见： [LogServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/LogServiceDemo.java)
 
 ### 3. 通过管理控制台可以查看到应用输出日志，也可以进行下载
 
