@@ -98,13 +98,14 @@ FetchUrlService fetchUrlService = FetchUrlServiceFactory.getFetchUrlService();
 配置文件`appengine-service.properties`的内容和格式示例如下：
 
 ```bash
-# <服务类型>.<别名>.<属性名>=<属性值>
-cache.foo2.port=11211
-cache.foo2.username=user2
-cache.foo2.password=passwd2
+# KV的格式： <服务类型>.<别名>.<属性名>=<属性值>
+cache.foo.host=ocs.example.com
+cache.foo.port=11211
+cache.foo.username=user2
+cache.foo.password=passwd2
 ```
 
-### 配置的属性说明
+### 服务实例配置的属性说明
 
 注意，服务类型是个字符串常量，大小写也不要写错。
 
