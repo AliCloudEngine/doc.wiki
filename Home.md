@@ -15,8 +15,14 @@ ACE产品Portal： <http://ace.console.aliyun.com>
 文档目录
 ----------------------
 
-1. [[Quick Start of Java|quick-start-of-java]]
-1. [[Quick Start of PHP|quick-start-of-php]]
+### Java
+
+1. [[Quick Start of Java|quick-start-of-java]]，包含应用的结构、功能简介、如何部署上线上等。
+1. [[Java SDK的服务使用|service-and-sdk-usage-of-java]]
+
+### PHP
+
+1. [[Quick Start of PHP|quick-start-of-php]]，包含应用的结构、功能简介、如何部署上线上等。
 
 问题反馈
 ----------------------
