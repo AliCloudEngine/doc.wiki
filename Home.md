@@ -1,6 +1,8 @@
 ACE使用文档
 ===================
 
+[[ace-logo.png|width=128px]]
+
 `Alibaba Cloud Engine`（即**阿里巴巴云引擎**，简称`ACE`），是阿里云历经多年研发，于2013年7月推出的一款基于弹性计算平台的web应用运行环境，能够提供应用的线性伸缩、动态扩容以及多种相关服务。
 
 ACE产品Portal： <http://ace.console.aliyun.com>
