@@ -48,34 +48,64 @@ PHP应用快速开发指南
 在“版本管理”界面中, 可提交代码后自动部署, 可点击“开启”, 在本地提交的代码就会在当前应用自动部署生效：  
 [[15-version-deploy.png]]
 
-发布应用=====================
-“启动预览” 功能可以在发布前先查看应用站点的情况, 类似预发布功能；
-“发布” 功能即相当于应用站点正式上线, 在发布当前版本上线后, 您可根据具体情况随时点击“重新发布”重启您的应用：  
+发布应用
+=====================
+“启动预览” 功能可以在发布前先查看应用站点的情况, 类似预发布功能；
+“发布” 功能即相当于应用站点正式上线, 在发布当前版本上线后, 您可根据具体情况随时点击“重新发布”重启您的应用：  
 [[15-release-app.png]]
 
 访问应用
 =====================
-使用您创建应用时填写的二级域名( http://您的二级域名.aliapp.com )直接在浏览器上打开访问您的应用。使用扩展服务=====================
-获取扩展服务
-------------------### 初始化服务SDK
-通过`Alibaba::`应用`SDK`名，来初始化相关服务的`SDK`。
-以存储服务为例：
-```php$storage = Alibaba::Storage('存储空间名称');
+使用您创建应用时填写的二级域名( http://您的二级域名.aliapp.com )直接在浏览器上打开访问您的应用。
+
+使用扩展服务
+=====================
+获取扩展服务
+------------------
+
+### 初始化服务SDK
+通过`Alibaba::`应用`SDK`名，来初始化相关服务的`SDK`。
+以存储服务为例：
+```php
+$storage = Alibaba::Storage('存储空间名称');
 ```
-### 传入参数
-有的SDK模块允许在获取实例时传入参数，有的允许在使用时传入参数。以存储服务为例：```php$storage = Alibaba::Storage('存储空间名称'); //使用指定的存储空间$storage = Alibaba::Storage(); //使用默认系统默认的存储空间
+### 传入参数
+有的SDK模块允许在获取实例时传入参数，有的允许在使用时传入参数。
+以存储服务为例：
+
+```php
+$storage = Alibaba::Storage('存储空间名称'); //使用指定的存储空间
+$storage = Alibaba::Storage(); //使用默认系统默认的存储空间
 ```
 
-具体情况详见相关扩展服务的详细说明。缓存服务------------------在控制台创建一个名称为`mycached`的缓存空间：  
+具体情况详见相关扩展服务的详细说明。
+
+缓存服务
+------------------
+
+在控制台创建一个名称为`mycached`的缓存空间：  
 [[15-create-cache.png]]
 
 在代码中使用`mycached`：
 
 ```php
-Alibaba::Cache('mycached')->add('key1', time());Alibaba::Cache('mycached')->set('key2', time()); $array = array(    'key1', 'key2');$values = Alibaba::Cache('mycached')->get($array);$values = Alibaba::Cache('mycached')->get('key1');print_r($values);```
-MySQL服务------------------
-先开通MySQL服务，设置root密码后开通：  
-[[15-create-mysql.png]]开通后显示您的MySQL实例(地址), 数据库名和帐户名：  [[15-mysql-info.png]]
+Alibaba::Cache('mycached')->add('key1', time());
+Alibaba::Cache('mycached')->set('key2', time());
+ 
+$array = array(
+    'key1', 'key2'
+);
+$values = Alibaba::Cache('mycached')->get($array);
+$values = Alibaba::Cache('mycached')->get('key1');
+print_r($values);
+```
+MySQL服务
+------------------
+先开通MySQL服务，设置root密码后开通：  
+[[15-create-mysql.png]]
+
+开通后显示您的MySQL实例(地址), 数据库名和帐户名：  
+[[15-mysql-info.png]]
 
 注意：更多信息和设置请点击进入“数据库控制台”。
 
@@ -86,15 +116,87 @@ Alibaba::Cache('mycached')->add('key1', time());Alibaba::Cache('mycached')->set
 [[15-create-timer.png]]
 
 说明：
-* 执行的`URL`: 为当前应用中的某个已存在的`URL`* 时间规则: 可参考`Linux`的`crontab`的规则* 如：`30 20 * * *`表示每晚的`20:30`执行任务
-页面抓取服务------------------
-在代码中使用页面抓取服务实例：### GET请求
-```php//以下实例为最简单的页面GET请求，两种写法等价。$curl = Alibaba::Curl('http://www.aliyun.com/', 'get');//第一种写法，指定get方法var_dump($curl);$curl = Alibaba::Curl('http://www.aliyun.com/');//不指定方法，系统默认方法为getvar_dump($curl);//如果GET请求时传递了$data，则$data为GET请求中的参数，上例所请求的地址将是： http://www.aliyun.com/?test=123$curl = Alibaba::Curl('http://www.aliyun.com/', 'get', array('test'=>123));var_dump($curl);```### POST请求
-```php//POST请求需要至少传递2个参数：$curl = Alibaba::Curl('http://www.aliyun.com/', 'post');//如果传递了$data，则$data为POST的内容。$curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'=>123));
-```存储服务------------------
-创建一个名称为`test`的储存空间：  
-[[15-create-store.png]]修改访问权限: 是为了让其它人可以通过链接访问到您的存储空间：  
+* 执行的`URL`: 为当前应用中的某个已存在的`URL`
+* 时间规则: 可参考`quartz`的`crontab`的规则。
+* 如：`30 20 * * *`表示每晚的`20:30`执行任务
+
+页面抓取服务
+------------------
+在代码中使用页面抓取服务实例：
+
+### GET请求
+```php
+// 以下实例为最简单的页面GET请求，两种写法等价。
+$curl = Alibaba::Curl('http://www.aliyun.com/', 'get'); //第一种写法，指定get方法
+var_dump($curl);
+
+$curl = Alibaba::Curl('http://www.aliyun.com/'); //不指定方法，系统默认方法为get
+var_dump($curl);
+
+// 如果GET请求时传递了$data，则$data为GET请求中的参数，上例所请求的地址将是： http://www.aliyun.com/?test=123
+$curl = Alibaba::Curl('http://www.aliyun.com/', 'get', array('test'=>123));
+var_dump($curl);
+```
+
+### POST请求
+```php
+//POST请求需要至少传递2个参数：
+$curl = Alibaba::Curl('http://www.aliyun.com/', 'post');
+
+//如果传递了$data，则$data为POST的内容。
+$curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'=>123));
+```
+
+存储服务
+------------------
+创建一个名称为`test`的储存空间：  
+[[15-create-store.png]]
+
+修改访问权限: 是为了让其它人可以通过链接访问到您的存储空间：  
 [[15-store-privilege.png]]
 
 说明：
-当前存储空间名称为`test`, 在此空间下有一个`1.jpg`的图片, 那么用户可以通过`xxx.oss.aliyuncd.com/1.jpg`直接访问到。代码示例：```php//指定一个存储空间：$storage  = Alibaba::Storage('test');$res = $storage ->saveText("_the_test_case_key", "anything", -11);echo '通过文本上传文件:';var_dump($res); echo '检查文件是否存在:';$res = $storage ->fileExists("显然不存在的object");var_dump($res);$res = $storage ->fileExists("_the_test_case_key");var_dump($res); echo '取得meta信息:';$res = $storage ->getMeta("_the_test_case_key");var_dump($res); echo '通过本地文件上传文件:';$res = $storage ->saveFile("_the_test_case_key", "./1.txt");var_dump($res); echo '拷贝文件（预期成功）:';$res = $storage ->move("_the_test_case_key", "_the_test_case_key_1");var_dump($res); echo '删除:';$res = $storage ->delete("_the_test_case_key");var_dump($res); echo '移动文件（预期失败）:';$res = $storage ->move("_the_test_case_key", "_the_test_case_key_1");var_dump($res); echo '获取:';$res = $storage ->get("_the_test_case_key_1");var_dump($res); echo '删除:';$res = $storage ->delete("_the_test_case_key_1");```
+当前存储空间名称为`test`, 在此空间下有一个`1.jpg`的图片, 那么用户可以通过`xxx.oss.aliyuncd.com/1.jpg`直接访问到。
+
+代码示例：
+
+```php
+//指定一个存储空间：
+$storage  = Alibaba::Storage('test');
+$res = $storage ->saveText("_the_test_case_key", "anything", -11);
+echo '通过文本上传文件:';
+var_dump($res);
+ 
+echo '检查文件是否存在:';
+$res = $storage ->fileExists("显然不存在的object");
+var_dump($res);
+$res = $storage ->fileExists("_the_test_case_key");
+var_dump($res);
+ 
+echo '取得meta信息:';
+$res = $storage ->getMeta("_the_test_case_key");
+var_dump($res);
+ 
+echo '通过本地文件上传文件:';
+$res = $storage ->saveFile("_the_test_case_key", "./1.txt");
+var_dump($res);
+ 
+echo '拷贝文件（预期成功）:';
+$res = $storage ->move("_the_test_case_key", "_the_test_case_key_1");
+var_dump($res);
+ 
+echo '删除:';
+$res = $storage ->delete("_the_test_case_key");
+var_dump($res);
+ 
+echo '移动文件（预期失败）:';
+$res = $storage ->move("_the_test_case_key", "_the_test_case_key_1");
+var_dump($res);
+ 
+echo '获取:';
+$res = $storage ->get("_the_test_case_key_1");
+var_dump($res);
+ 
+echo '删除:';
+$res = $storage ->delete("_the_test_case_key_1");
+```
