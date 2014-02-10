@@ -112,7 +112,7 @@ MySQL服务
 先开通`MySQL`服务，设置`roo`t密码后开通：  
 [[15-create-mysql.png]]
 
-开通后显示您的`MySQL`实例(地址), 数据库名和帐户名：  
+开通后显示您的`MySQL`实例(地址)，数据库名和帐户名：  
 [[15-mysql-info.png]]
 
 注意：更多信息和设置请点击进入“数据库控制台”。
@@ -124,9 +124,10 @@ MySQL服务
 [[15-create-timer.png]]
 
 说明：
-* 执行的`URL`: 为当前应用中的某个已存在的`URL`
-* 时间规则: 可参考`quartz`的`crontab`的规则。
-* 如：`30 20 * * *`表示每晚的`20:30`执行任务
+
+* 执行的`URL`： 为当前应用中的某个已存在的`URL`。
+* 时间规则： 可参考`Quartz`的`crontab`的规则。   
+例如：`30 20 * * ?`表示每晚的`20:30`执行任务。
 
 页面抓取服务
 ------------------
@@ -137,10 +138,10 @@ MySQL服务
 
 ```php
 // 以下实例为最简单的页面GET请求，两种写法等价。
-$curl = Alibaba::Curl('http://www.aliyun.com/', 'get'); //第一种写法，指定get方法
+$curl = Alibaba::Curl('http://www.aliyun.com/', 'get'); // 第一种写法，指定get方法
 var_dump($curl);
 
-$curl = Alibaba::Curl('http://www.aliyun.com/'); //不指定方法，系统默认方法为get
+$curl = Alibaba::Curl('http://www.aliyun.com/'); // 不指定方法，系统默认方法为get
 var_dump($curl);
 
 // 如果GET请求时传递了$data，则$data为GET请求中的参数，上例所请求的地址将是： http://www.aliyun.com/?test=123
@@ -151,10 +152,10 @@ var_dump($curl);
 ### POST请求
 
 ```php
-//POST请求需要至少传递2个参数：
+// POST请求需要至少传递2个参数：
 $curl = Alibaba::Curl('http://www.aliyun.com/', 'post');
 
-//如果传递了$data，则$data为POST的内容。
+// 如果传递了$data，则$data为POST的内容。
 $curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'=>123));
 ```
 
@@ -173,7 +174,7 @@ $curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'
 代码示例：
 
 ```php
-//指定一个存储空间：
+// 指定一个存储空间：
 $storage  = Alibaba::Storage('test');
 $res = $storage ->saveText("_the_test_case_key", "anything", -11);
 echo '通过文本上传文件:';
