@@ -3,7 +3,7 @@ ACE使用文档
 
 [[ace-logo.png|width=128px]]
 
-`Alibaba Cloud Engine`（即**阿里巴巴云引擎**，简称`ACE`），是阿里云历经多年研发，于2013年7月推出的一款基于弹性计算平台的web应用运行环境，能够提供应用的线性伸缩、动态扩容以及多种相关服务。
+`Alibaba Cloud Engine`（即**阿里巴巴云引擎**，简称`ACE`）是Alibaba的PAAS平台，是一套完整的可弹性伸缩的网络应用托管环境和解决方案，能够提供应用的线性伸缩、动态扩容以及多种相关服务。阿里云历经多年研发，于2013年7月推出，目前主要面向`Web`应用。
 
 ACE产品Portal： <http://ace.console.aliyun.com>
 
@@ -19,12 +19,12 @@ ACE产品Portal： <http://ace.console.aliyun.com>
 
 ### Java
 
-1. [[Quick Start of Java|quick-start-of-java]]，包含应用的结构、功能简介、如何部署上线上等。
+1. [[Quick Start of Java|quick-start-of-java]]，包含应用的结构、功能简介、如何部署到线上等说明。
 1. [[Java SDK的服务使用|service-and-sdk-usage-of-java]]
 
 ### PHP
 
-1. [[Quick Start of PHP|quick-start-of-php]]，包含应用的结构、功能简介、如何部署上线上等。
+1. [[Quick Start of PHP|quick-start-of-php]]，包含应用的结构、功能简介、如何部署到线上等说明。
 
 问题反馈
 ----------------------
