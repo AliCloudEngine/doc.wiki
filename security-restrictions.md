@@ -17,7 +17,9 @@
 * get_current_user
 * get_magic_quotes_runtime
 * set_magic_quotes_runtime
-* 获取脚本用户及资源信息：
+
+### 获取脚本用户及资源信息
+
 * get_mygid
 * get_myinode
 * get_mypid
@@ -29,16 +31,18 @@
 
 ### 获取ini配置文件信息
 
-ini_get_all
-ini_get
-ini_restore
-ini_set
-php_ini_loaded_file
-php_ini_scanned_files
-ini_alter
-获取php服务信息：
-php_uname
-phpinfo
+* ini_get_all
+* ini_get
+* ini_restore
+* ini_set
+* php_ini_loaded_file
+* php_ini_scanned_files
+* ini_alter
+
+### 获取php服务信息
+
+* php_uname
+* phpinfo
 
 ### PHP目录操作
 
@@ -101,7 +105,7 @@ phpinfo
 
 ### 文件缓存
 
-CE本地文件读写受限制，虽然通过上面的文件读写同步可以实现，但是考虑到效率问题，建议在文件缓存上面再部署一层全文memcache缓存结构。 
+`CE`本地文件读写受限制，虽然通过上面的文件读写同步可以实现，但是考虑到效率问题，建议在文件缓存上面再部署一层全文`memcache`缓存结构。 
  
 ### Memcache缓存        
 
