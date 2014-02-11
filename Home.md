@@ -26,6 +26,7 @@ ACE产品Portal： <http://ace.console.aliyun.com>
 ### PHP
 
 1. [[Quick Start of PHP|quick-start-of-php]]，包含应用的结构、功能简介、如何部署到线上等说明。
+2. [[PHP App Config|PHP-app-config]]，包含 PHP 的 rewrite、目录访问限制、IP访问限制、本地读写与OSS同步
 
 问题反馈
 ----------------------
