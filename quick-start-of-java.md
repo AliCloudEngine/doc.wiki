@@ -59,6 +59,8 @@ mvn install
 发布应用
 =======================
 
+开发`SDK`提供本地调试和模拟运行，在[这里](http://oss.aliyuncs.com/sdk-container/ace-container.tar.gz)下载。
+
 本地调试和模拟运行通过后，就可以把`war`文件上传`ACE`并执行部署了。
 
 
