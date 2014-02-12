@@ -16,6 +16,13 @@ rewrite:
       script: /hello.php
 ```
 
+特殊应用,如: wordpress
+```
+rewrite:
+    - url: ^/archives/[0-9]+$
+      script: /index.php
+```
+
 配置目录访问控制
 ======================
 * 列出禁止浏览器访问的/ace/app/webroot/下的目录
