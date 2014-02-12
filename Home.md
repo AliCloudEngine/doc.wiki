@@ -12,7 +12,6 @@ ACE产品Portal： <http://ace.console.aliyun.com>
 - [ACE整体介绍](http://help.aliyun.com/manual?spm=0.0.0.0.fzFTk1&helpId=179)
 - [ACE的应用模板移植](http://help.aliyun.com/manual?spm=0.0.0.0.k735Mv&helpId=311)
 - [Node.js环境](http://help.aliyun.com/manual?spm=0.0.0.0.SjNd1n&helpId=313)
-- [PHP环境]
 - [云引擎 ACE](http://www.aliyun.com/product/ace/)
 
 文档目录
@@ -31,7 +30,7 @@ ACE产品Portal： <http://ace.console.aliyun.com>
 问题反馈
 ----------------------
 
-`ACE`和这个文档还在待续完善中，如有关于ACE的任何问题欢迎反馈：
+`ACE`和这个文档还在待续完善中，如有关于`ACE`的任何问题欢迎反馈：
 
 - 发到[邮件列表](http://ace.60003.x6.nabble.com/) （Powered by [nabble](http://www.nabble.com/)）
   - 点击【选项】-【通过电子邮箱发布】（即[这个页面](http://alibaba-cloud-engine-ace.60003.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=1)），来获得这个邮件列表的地址来发布信息。
