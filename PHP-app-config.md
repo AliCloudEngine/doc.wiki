@@ -18,10 +18,11 @@ rewrite:
 
 特殊应用,如: wordpress
 ```
-rewrite:
-    - url: ^/archives/[0-9]+$
-      script: /index.php
+tryuri:
+    - path: / #如果你的 blog在 /wp下, 请配置 /wp
+      script: /index.php #表示uri请求会转发到 /index.php
 ```
+
 
 配置目录访问控制
 ======================
