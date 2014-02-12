@@ -71,12 +71,12 @@ mvn install
 3. 运行`ace-container\bin\startup.bat(sh)`启动容器。
 4. 访问`127.0.0.1:8080\你应用的名称\页面地址`，访问你的页面。
 
-本地调试和模拟运行通过后，就可以把`war`文件上传`ACE`并执行部署了。
-
 注意的问题：
 
-1. 日志请输出到`${catalina.base}`的`log`目录下（`tomcat`的`log`目录）
-1. 目前禁止写本地文件，请使用`StoreService`
+1. 日志请输出到`${catalina.base}`的`log`目录下（`tomcat`的`log`目录）。
+1. 目前禁止写本地文件，请使用`StoreService`。
+
+本地调试和模拟运行通过后，就可以把`war`文件上传`ACE`并执行部署了。
 
 登录管理控制台
 ----------------------
