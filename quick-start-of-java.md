@@ -59,10 +59,24 @@ mvn install
 发布应用
 =======================
 
-开发`SDK`提供本地调试和模拟运行，在[这里](http://oss.aliyuncs.com/sdk-container/ace-container.tar.gz)下载。
+本地调试和模拟运行
+----------------------
+
+线下开发`SDK`提供本地调试和模拟运行，下载地址：[`ace-container.tar.gz`](http://oss.aliyuncs.com/sdk-container/ace-container.tar.gz)。
+
+使用方法：
+
+1. 解压之前下载的对应的`ace-container.tar.gz`文件，它其实就是我们的应用服务器（`Tomcat`容器）。
+2. 打包你的web应用代码（`war`包），放到`ace-container\webapp\`目录下。
+3. 运行`ace-container\bin\startup.bat(sh)`启动容器。
+4. 访问`127.0.0.1:8080\你应用的名称\页面地址`，访问你的页面。
 
 本地调试和模拟运行通过后，就可以把`war`文件上传`ACE`并执行部署了。
 
+注意的问题：
+
+1. 日志请输出到`${catalina.base}`的`log`目录下（`tomcat`的`log`目录）
+1. 目前禁止写本地文件，请使用`StoreService`
 
 登录管理控制台
 ----------------------
