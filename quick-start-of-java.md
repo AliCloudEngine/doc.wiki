@@ -84,7 +84,7 @@ mvn install
 打开`ACE`的管理控制台（需要以`aliyun`账号登录）：<http://ace.console.aliyun.com>  
 
 输入您收到的邀请码  
-[[invite-code.png]]
+[[37-invite-code.png]]
 
 创建应用
 ----------------------
@@ -161,7 +161,7 @@ MySQL服务
 ---------------------------
 
 先开通MySQL服务，设置root密码后开通：  
-[[rds-create.png]]
+[[37-create-rds.png]]
 
 开通后显示您的MySQL实例（地址）, 数据库名和帐户名：  
 [[37-db-info.png]]    
@@ -182,7 +182,7 @@ database.password=ace_demo_pw
 ---------------------------
 
 通过管理控制台创建一个缓存空间（假设名称为`ace_demo`）
-[[cache-create.png]]
+[[37-create-cache.png]]
 
 在代码中获取缓存的`Client`，通过Client操作缓存空间，进行数据存取。
 
@@ -294,4 +294,4 @@ System.err.println("system err: Hello Ace!");
 完整示例见： [LogServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/LogServiceDemo.java)
 
 通过管理控制台可以查看到应用输出日志，也可以进行下载。*注意*：可能会有10秒到2分钟的延迟。  
-[[view-log.png]]
+[[37-view-log.png]]
