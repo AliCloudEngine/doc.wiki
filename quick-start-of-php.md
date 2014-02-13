@@ -175,8 +175,8 @@ $curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'
 [[15-store-privilege.png]]
 
 说明：
-当前存储空间名称为`test`, 在此空间下有一个`1.jpg`的图片, 那么用户可以通过`http://test.oss.aliyuncd.com/1.jpg`直接访问到。  
-即映入成访问`URL`的规则是 `http://<空间名>.oss.aliyuncd.com/<文件路径>`。
+当前存储空间名称为`test`, 在此空间下有一个`1.jpg`的图片, 那么用户可以通过`http://test.oss.aliyuncs.com/1.jpg`直接访问到。  
+即映入成访问`URL`的规则是 `http://<空间名>.oss.aliyuncs.com/<文件路径>`。
 
 代码示例：
 
