@@ -30,13 +30,13 @@ PHP应用快速开发指南
 =====================
 
 在创建好版本后, 您可以使用任意`svn`工具上传代码, 对于`Windows`用户, 可以使用`TortoiseSVN`, 下载地址: <http://tortoisesvn.net/downloads.zh.html>, 安装完成后, 创建一个空目录, 右击鼠标导出(`SVN Checkout`)：  
-[[15-svn-co.png|width=192px]]
+[[15-svn-co.png|width=256px]]
 
 输入版本管理中的`SVN`地址：  
-[[15-svn-addr.png|width=256px]]
+[[15-svn-addr.png|width=320px]]
 
 正常情况下, 会要求输入您的`svn`用户名/密码, 您可以在“版本管理”面板的下方查看您的用户名, 第一次使用时请修改您的`svn`密码：  
-[[15-svn-passwd.png|width=256px]]
+[[15-svn-passwd.png|width=320px]]
 
 代码导出后, 您可以看到默认的根目录下有一个`webroot`目录, 以及目录中的`index.php`文件。在此之后, 对于新增的代码文件时需要通过右击文件, 弹出菜单的 “SVN add” 操作来添加：代码导出后, 您可以看到默认的根目录下有一个`webroot`目录, 以及目录中的`index.php`文件。在此之后, 对于新增的代码文件时需要通过右击文件, 弹出菜单的 “SVN add” 操作来添加：  
 [[15-svn-add.png]]
