@@ -76,6 +76,7 @@ ini_get 可获取配置列表
 * xhprof.output_dir
 
 ini_set 可配置列表
+===============
 * arg_separator.output
 * assert.active
 * assert.bail
