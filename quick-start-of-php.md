@@ -53,7 +53,7 @@ PHP应用快速开发指南
 “启动预览” 功能可以在发布前先查看应用站点的情况, 类似预发布功能；
 
 “发布” 功能即相当于应用站点正式上线, 在发布当前版本上线后, 您可根据具体情况随时点击“重新发布”重启您的应用：  
-[[15-release-app.png|width=512px]]
+[[15-code-version.png|width=768px]]
 
 访问应用
 =====================
@@ -169,7 +169,7 @@ $curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'
 ------------------
 
 创建一个名称为`test`的储存空间：  
-[[15-create-store.png|width=512]]
+[[15-create-store.png|width=512px]]
 
 修改访问权限: 是为了让其它人可以通过链接访问到您的存储空间：  
 [[15-store-privilege.png]]
