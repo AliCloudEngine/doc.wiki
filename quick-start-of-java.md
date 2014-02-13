@@ -83,7 +83,7 @@ mvn install
 
 打开`ACE`的管理控制台（需要以`aliyun`账号登录）：<http://ace.console.aliyun.com>  
 
-输入您收到的邀请码  
+如果你还没有开通`ACE`，目前需要获取先获取邀请码，并输入您收到的邀请码：  
 [[37-invite-code.png]]
 
 创建应用
