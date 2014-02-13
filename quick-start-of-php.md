@@ -10,42 +10,42 @@ PHP应用快速开发指南
 * 模式: **单实例**意味着您的应用只有一个运行实例；**集群模式**表示您的应用会有多个运行实例，在一段时间内，其中任意一个运行实例的宕机并不影响基本访问；
 * 弹性策略： 当您的应用负载过高或其它不可用故障时，弹性策略会自动增加运行您应用的运行实例的资源，以满足正常访问要求；
 
-[[15-create-app.png|width=50%]]
+[[15-create-app.png|width=384px]]
 
 创建版本
 =====================
 
 在创建应用成功后出现：  
-[[15-create-version.png]]
+[[15-create-version.png|width=256px]]
 
 点击“上传应用”, 进入“版本管理”界面：   
-[[15-update-app.png]]
+[[15-update-app.png|width=256px]]
 
 这边我们新用户表示暂时没有其它版本的代码可以复制, 选择“以后再提交代码”, 最后在版本管理界面中出现刚刚创建好的默认代码版本：  
-[[15-create-svn.png]]
+[[15-create-svn.png|width=128px]]
 
-[[15-code-version.png]]
+[[15-code-version.png|width=384px]]
 
 上传代码
 =====================
 
 在创建好版本后, 您可以使用任意`svn`工具上传代码, 对于`Windows`用户, 可以使用`TortoiseSVN`, 下载地址: <http://tortoisesvn.net/downloads.zh.html>, 安装完成后, 创建一个空目录, 右击鼠标导出(`SVN Checkout`)：  
-[[15-svn-co.png]]
+[[15-svn-co.png|width=192px]]
 
 输入版本管理中的`SVN`地址：  
-[[15-svn-addr.png]]
+[[15-svn-addr.png|width=256px]]
 
 正常情况下, 会要求输入您的`svn`用户名/密码, 您可以在“版本管理”面板的下方查看您的用户名, 第一次使用时请修改您的`svn`密码：  
-[[15-svn-passwd.png]]
+[[15-svn-passwd.png|width=256px]]
 
 代码导出后, 您可以看到默认的根目录下有一个`webroot`目录, 以及目录中的`index.php`文件。在此之后, 对于新增的代码文件时需要通过右击文件, 弹出菜单的 “SVN add” 操作来添加：代码导出后, 您可以看到默认的根目录下有一个`webroot`目录, 以及目录中的`index.php`文件。在此之后, 对于新增的代码文件时需要通过右击文件, 弹出菜单的 “SVN add” 操作来添加：  
 [[15-svn-add.png]]
 
 然后再进行“SVN Commit” 操作, 正式提交到`ACE SVN`上：  
-[[15-svn-ci.png]]
+[[15-svn-ci.png|width=256px]]
 
 在“版本管理”界面中, 可提交代码后自动部署, 可点击“开启”, 在本地提交的代码就会在当前应用自动部署生效：  
-[[15-version-deploy.png]]
+[[15-version-deploy.png|width=256px]]
 
 发布应用
 =====================
@@ -53,7 +53,7 @@ PHP应用快速开发指南
 “启动预览” 功能可以在发布前先查看应用站点的情况, 类似预发布功能；
 
 “发布” 功能即相当于应用站点正式上线, 在发布当前版本上线后, 您可根据具体情况随时点击“重新发布”重启您的应用：  
-[[15-release-app.png]]
+[[15-release-app.png|width=384px]]
 
 访问应用
 =====================
@@ -89,7 +89,7 @@ $storage = Alibaba::Storage(); //使用默认系统默认的存储空间
 ------------------
 
 在控制台创建一个名称为`mycached`的缓存空间：  
-[[15-create-cache.png]]
+[[15-create-cache.png|width=384px]]
 
 在代码中使用`mycached`：
 
@@ -109,10 +109,10 @@ MySQL服务
 ------------------
 
 先开通`MySQL`服务，设置`roo`t密码后开通：  
-[[15-create-mysql.png]]
+[[15-create-mysql.png|width=256px]]
 
 开通后显示您的`MySQL`实例(地址)，数据库名和帐户名：  
-[[15-mysql-info.png]]
+[[15-mysql-info.png|width=256px]]
 
 注意：更多信息和设置请点击进入“数据库控制台”。
 
@@ -120,7 +120,7 @@ MySQL服务
 ------------------
 
 创建一个定时任务：  
-[[15-create-timer.png]]
+[[15-create-timer.png|width=384px]]
 
 说明：
 
