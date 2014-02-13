@@ -19,9 +19,9 @@ _任何的本地文件写入修改将视为临时行为,永久性写入请参考
 
 主要参数配置
 ============
-* memory_limit: 脚本可分配的内存 默认：32M
-* post_max_size: post数据大小 默认：8M
-* upload_max_filesize: 上传文件大小 默认：8M
+* memory_limit: 脚本可分配的内存 默认: 32M
+* post_max_size: post数据大小 默认: 8M
+* upload_max_filesize: 上传文件大小 默认: 8M
 * default_socket_timeout: 15s
 * max_execution_time: 30s
 * 临时目录: `/ace/tmp`
