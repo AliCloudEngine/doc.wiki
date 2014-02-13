@@ -5,16 +5,101 @@ ACE php 基于 php5.4 以上版本构建.
 * session: 128M
 * cache: 512M
 * 本地磁盘空间(临时): 1G 
-_注: ACE php 提供任意目录和文件写入能力, 但不建议在本地磁盘写文件, 任何的本地文件写入修改将视为临时行为,永久性定入请参考[本地读写同步OSS(storage)](https://github.com/AliCloudEngine/doc/wiki/PHP-app-config#wiki-%E6%9C%AC%E5%9C%B0%E8%AF%BB%E5%86%99%E5%90%8C%E6%AD%A5ossstorage)_
 
-临时目录
-============
-`/ace/tmp`
+_注: ACE php 提供任意目录和文件写入能力, 但不建议在本地磁盘写文件, 任何的本地文件写入修改将视为临时行为,永久性定入请参考[本地读写同步OSS(storage)](https://github.com/AliCloudEngine/doc/wiki/PHP-app-config#wiki-%E6%9C%AC%E5%9C%B0%E8%AF%BB%E5%86%99%E5%90%8C%E6%AD%A5ossstorage)_
+* memory_limit: 脚本可分配的内存 默认：32M
+* post_max_size: post数据大小 默认：8M
+* upload_max_filesize: 上传文件大小 默认：8M
+* 临时目录: `/ace/tmp`
+
 
 可用扩展
 ============
 * [BCMath](http://www.php.net/manual/zh/book.bc.php)
 * [Mcrypt](http://cn2.php.net/manual/zh/book.mcrypt.php)
+
+ini_get 可获取配置列表
+====================
+* arg_separator.output
+* assert.active
+* assert.bail
+* assert.warning
+* assert.callback
+* assert.quiet_eval
+* auto_detect_line_endings
+* date.default_latitude
+* date.default_longitude
+* date.sunrise_zenith
+* date.sunset_zenith
+* date.timezone
+* default_charset
+* default_mimetype
+* display_errors
+* error_append_string
+* error_prepend_string
+* error_reporting
+* ignore_repeated_errors
+* ignore_repeated_source
+* precision
+* user_agent
+* magic_quotes_runtime
+* allow_url_fopen
+* auto_detect_line_endings
+* enable_dl
+* error_log
+* file_uploads
+* include_path
+* log_errors
+* magic_quotes_gpc
+* max_execution_time
+* mbstring.func_overload
+* memory_limit
+* mysql.default_host
+* mysql.default_port
+* open_basedir
+* output_handler
+* pcre.recursion_limit
+* post_max_size
+* register_globals
+* safe_mode
+* sendmail_from
+* SMTP
+* smtp_port
+* track_errors
+* upload_max_filesize
+* upload_tmp_dir
+* user_agent
+* zlib.output_compression
+* short_open_tag
+* acl.app_id
+* session.cookie_lifetime
+* xhprof.output_dir
+
+ini_set 可配置列表
+* arg_separator.output
+* assert.active
+* assert.bail
+* assert.warning
+* assert.callback
+* assert.quiet_eval
+* auto_detect_line_endings
+* date.default_latitude
+* date.default_longitude
+* date.sunrise_zenith
+* date.sunset_zenith
+* date.timezone
+* default_charset
+* default_mimetype
+* display_errors
+* error_append_string
+* error_prepend_string
+* error_reporting
+* ignore_repeated_errors
+* ignore_repeated_source
+* precision
+* user_agent
+* magic_quotes_runtime
+* short_open_tag
 
 禁用函数
 =============
