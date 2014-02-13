@@ -1,5 +1,7 @@
 * ACE php 基于 php5.4 以上版本构建
-* 定制了部分函数实现, 几乎完全兼容原生php语法
+* 透明定制了部分函数实现, 几乎完全兼容原生php语法
+* 无需定制本地开发环境, 应用无缝迁移到 ACE
+* 全方位分布式集群架构, 高可用, 可伸缩
 * 提供了完善的安全隔离以及资源隔离([数据库](http://www.aliyun.com/product/rds/)、[缓存](http://www.aliyun.com/product/ocs/?spm=5176.383715.2.7.CJjHgo)、网络、cpu、内存、磁盘IO等等)
 
 
@@ -8,8 +10,8 @@
 * svn 代码空间: 512M
 * session: 128M
 * cache: 512M
-* 本地磁盘空间(临时): 1G
 * 禁止设置 `cookie/session` 域为: `*.aliapp.com`
+* 本地磁盘空间(临时): 1G
 
 _注: ACE php 提供任意目录和文件写入能力, 但不建议在本地磁盘写文件,_
 
