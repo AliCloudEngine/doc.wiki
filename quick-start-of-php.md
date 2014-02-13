@@ -22,7 +22,7 @@ PHP应用快速开发指南
 [[15-update-app.png|width=256px]]
 
 这边我们新用户表示暂时没有其它版本的代码可以复制, 选择“以后再提交代码”, 最后在版本管理界面中出现刚刚创建好的默认代码版本：  
-[[15-create-svn.png|width=512px]]
+[[15-create-svn.png|width=284px]]
 
 [[15-code-version.png|width=768px]]
 
@@ -45,7 +45,7 @@ PHP应用快速开发指南
 [[15-svn-ci.png|width=256px]]
 
 在“版本管理”界面中, 可提交代码后自动部署, 可点击“开启”, 在本地提交的代码就会在当前应用自动部署生效：  
-[[15-version-deploy.png|width=256px]]
+[[15-version-deploy.png|width=160px]]
 
 发布应用
 =====================
@@ -53,7 +53,7 @@ PHP应用快速开发指南
 “启动预览” 功能可以在发布前先查看应用站点的情况, 类似预发布功能；
 
 “发布” 功能即相当于应用站点正式上线, 在发布当前版本上线后, 您可根据具体情况随时点击“重新发布”重启您的应用：  
-[[15-release-app.png|width=384px]]
+[[15-release-app.png|width=512px]]
 
 访问应用
 =====================
@@ -108,7 +108,7 @@ print_r($values);
 MySQL服务
 ------------------
 
-先开通`MySQL`服务，设置`roo`t密码后开通：  
+先开通`MySQL`服务，设置`root`密码后开通：  
 [[15-create-mysql.png|width=256px]]
 
 开通后显示您的`MySQL`实例(地址)，数据库名和帐户名：  
@@ -120,7 +120,7 @@ MySQL服务
 ------------------
 
 创建一个定时任务：  
-[[15-create-timer.png|width=384px]]
+[[15-create-timer.png|width=512px]]
 
 说明：
 
@@ -169,7 +169,7 @@ $curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'
 ------------------
 
 创建一个名称为`test`的储存空间：  
-[[15-create-store.png]]
+[[15-create-store.png|width=768]]
 
 修改访问权限: 是为了让其它人可以通过链接访问到您的存储空间：  
 [[15-store-privilege.png]]
