@@ -39,7 +39,7 @@ PHP应用快速开发指南
 [[15-svn-passwd.png|width=320px]]
 
 代码导出后, 您可以看到默认的根目录下有一个`webroot`目录, 以及目录中的`index.php`文件。在此之后, 对于新增的代码文件时需要通过右击文件, 弹出菜单的 “SVN add” 操作来添加：代码导出后, 您可以看到默认的根目录下有一个`webroot`目录, 以及目录中的`index.php`文件。在此之后, 对于新增的代码文件时需要通过右击文件, 弹出菜单的 “SVN add” 操作来添加：  
-[[15-svn-add.png]]
+[[15-svn-add.png|width=256px]]
 
 然后再进行“SVN Commit” 操作, 正式提交到`ACE SVN`上：  
 [[15-svn-ci.png|width=256px]]
