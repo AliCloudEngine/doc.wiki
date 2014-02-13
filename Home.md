@@ -23,7 +23,7 @@ ACE产品Portal： <http://ace.console.aliyun.com>
 1. [[Java SDK的服务使用|service-and-sdk-usage-of-java]]
 
 ### PHP
-1. [[ACE-PHP-运行环境|ACE-PHP-运行环境]]，PHP 运行环境说明, 一些参数、服务的配置和限制等
+1. [[PHP 运行环境|ACE-PHP-运行环境]]，PHP 运行环境说明, 一些参数、服务的配置和限制等
 2. [[Quick Start of PHP|quick-start-of-php]]，包含应用的结构、功能简介、如何部署到线上等说明。
 3. [[PHP App Config|PHP-app-config]]，包含 PHP 的 rewrite、目录访问限制、IP访问限制、本地读写与OSS同步
 
