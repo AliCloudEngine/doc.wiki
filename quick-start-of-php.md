@@ -22,9 +22,9 @@ PHP应用快速开发指南
 [[15-update-app.png|width=384px]]
 
 这边我们新用户表示暂时没有其它版本的代码可以复制, 选择“以后再提交代码”, 最后在版本管理界面中出现刚刚创建好的默认代码版本：  
-[[15-create-svn.png|width=512px]]
+[[15-create-svn.png|width=256px]]
 
-[[15-code-version.png|width=512px]]
+[[15-code-version.png|width=768px]]
 
 上传代码
 =====================
