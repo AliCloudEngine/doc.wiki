@@ -85,9 +85,7 @@ ini_get 可获取配置列表
 * user_agent
 * zlib.output_compression
 * short_open_tag
-* acl.app_id
 * session.cookie_lifetime
-* xhprof.output_dir
 
 ini_set 可配置列表
 ===============
