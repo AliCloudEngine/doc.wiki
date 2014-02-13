@@ -1,4 +1,5 @@
-ACE php 基于 php5.4 以上版本构建, 在操作系统层面提供了完善的安全隔离以及资源隔离([数据库](http://www.aliyun.com/product/rds/)/[缓存](http://www.aliyun.com/product/ocs/?spm=5176.383715.2.7.CJjHgo)/网络/cpu/内存/磁盘IO等等)
+ACE php 基于 php5.4 以上版本构建, 在操作系统层面提供了完善的安全隔离以及资源隔离
+([数据库](http://www.aliyun.com/product/rds/)/[缓存](http://www.aliyun.com/product/ocs/?spm=5176.383715.2.7.CJjHgo)/网络/cpu/内存/磁盘IO等等)
 
 主要服务限制
 ===========
@@ -7,7 +8,8 @@ ACE php 基于 php5.4 以上版本构建, 在操作系统层面提供了完善�
 * cache: 512M
 * 本地磁盘空间(临时): 1G 
 
-_注: ACE php 提供任意目录和文件写入能力, 但不建议在本地磁盘写文件, 任何的本地文件写入修改将视为临时行为,永久性定入请参考[本地读写同步OSS(storage)](https://github.com/AliCloudEngine/doc/wiki/PHP-app-config#wiki-%E6%9C%AC%E5%9C%B0%E8%AF%BB%E5%86%99%E5%90%8C%E6%AD%A5ossstorage)_
+_注: ACE php 提供任意目录和文件写入能力, 但不建议在本地磁盘写文件, 
+任何的本地文件写入修改将视为临时行为,永久性定入请参考[本地读写同步OSS(storage)](https://github.com/AliCloudEngine/doc/wiki/PHP-app-config#wiki-%E6%9C%AC%E5%9C%B0%E8%AF%BB%E5%86%99%E5%90%8C%E6%AD%A5ossstorage)_
 * memory_limit: 脚本可分配的内存 默认：32M
 * post_max_size: post数据大小 默认：8M
 * upload_max_filesize: 上传文件大小 默认：8M
