@@ -120,7 +120,7 @@ MySQL服务
 ------------------
 
 创建一个定时任务：  
-[[15-create-timer.png|width=512px]]
+[[15-create-timer.png|width=640px]]
 
 说明：
 
@@ -169,7 +169,7 @@ $curl = Alibaba::Curl('http://localhost/test/redirect.php', 'post', array('test'
 ------------------
 
 创建一个名称为`test`的储存空间：  
-[[15-create-store.png|width=768]]
+[[15-create-store.png|width=512]]
 
 修改访问权限: 是为了让其它人可以通过链接访问到您的存储空间：  
 [[15-store-privilege.png]]
