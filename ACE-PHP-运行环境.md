@@ -1,6 +1,9 @@
-ACE php 基于 php5.4 以上版本构建, 在操作系统层面提供了完善的安全隔离以及资源隔离
+* ACE php 基于 php5.4 以上版本构建
+* 定制了部分函数实现, 几乎完全兼容原生php语法
+* 提供了完善的安全隔离以及资源隔离
 
 ([数据库](http://www.aliyun.com/product/rds/)、[缓存](http://www.aliyun.com/product/ocs/?spm=5176.383715.2.7.CJjHgo)、网络、cpu、内存、磁盘IO等等)
+
 
 主要服务限制
 ===========
