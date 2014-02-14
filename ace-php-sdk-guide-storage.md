@@ -10,7 +10,8 @@ ACE持久存储服务
 开放存储服务（Open Storage Service，简称OSS）是支持任意数据类型的存储服务，支持任意时间、地点的数据上传和下载，OSS中每个存储对象（object）由名称、内容、描述三部分组成。
 OSS使您获得更稳定更安全的存储服务，使您开发大容量和高并发系统变得更容易，按量付费的方式能帮助您降低财务风险和成本。
 
-h3. 三.方法
+三.方法
+-------------
 || 方法 || 参数 || 返回值 || 说明 ||
 | get | $object\[, $path\] | boolean\|string 失败返回false,如果传入$path成功返回true，未传$path则成功返回文件内容 | 本方法将取出$object的内容并保存到$path的路径。 $object为要取出的对象的名称，$path为要保存的本地路径 |
 | getMeta | $object | array | 取得文件的元信息 |
@@ -22,7 +23,8 @@ h3. 三.方法
 | copy | $from, $to | boolean | 将Storage上的文件$from复制到$to的位置($to是新的文件名) |
 
 
-h3. 四.使用实例
+四.使用实例
+-------------
 ```php
 //用法一(使用默认别名)：
 $object = Alibaba::Storage()->get('object');
