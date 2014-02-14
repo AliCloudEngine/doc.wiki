@@ -12,15 +12,62 @@ OSS使您获得更稳定更安全的存储服务，使您开发大容量和高�
 
 三.方法
 -------------
-|| 方法 || 参数 || 返回值 || 说明 ||
-| get | $object\[, $path\] | boolean\|string 失败返回false,如果传入$path成功返回true，未传$path则成功返回文件内容 | 本方法将取出$object的内容并保存到$path的路径。 $object为要取出的对象的名称，$path为要保存的本地路径 |
-| getMeta | $object | array | 取得文件的元信息 |
-| saveText| $object, $content\[, $exp_time\] | boolean | 将$content的内容保存到名为$object的位置，$exp为过期时间 |
-| saveFile| $object, $file | boolean | 将本地文件$file上传到$object的位置 |
-| fileExists | $object | boolean | 检查$object是否存在 |
-| delete | $object | boolean | 删除$object |
-| move | $from, $to | boolean | 将Storage上的文件$from移动到$to的位置($to是新的文件名) |
-| copy | $from, $to | boolean | 将Storage上的文件$from复制到$to的位置($to是新的文件名) |
+<table class="confluenceTable"><tbody>
+<tr>
+<th class="confluenceTh"> 方法 </th>
+<th class="confluenceTh"> 参数 </th>
+<th class="confluenceTh"> 返回值 </th>
+<th class="confluenceTh"> 说明 </th>
+</tr>
+<tr>
+<td class="confluenceTd"> get </td>
+<td class="confluenceTd"> $object[, $path] </td>
+<td class="confluenceTd"> boolean|string 失败返回false,如果传入$path成功返回true，未传$path则成功返回文件内容 </td>
+<td class="confluenceTd"> 本方法将取出$object的内容并保存到$path的路径。 $object为要取出的对象的名称，$path为要保存的本地路径 </td>
+</tr>
+<tr>
+<td class="confluenceTd"> getMeta </td>
+<td class="confluenceTd"> $object </td>
+<td class="confluenceTd"> array </td>
+<td class="confluenceTd"> 取得文件的元信息 </td>
+</tr>
+<tr>
+<td class="confluenceTd"> saveText</td>
+<td class="confluenceTd"> $object, $content[, $exp_time] </td>
+<td class="confluenceTd"> boolean </td>
+<td class="confluenceTd"> 将$content的内容保存到名为$object的位置，$exp为过期时间 </td>
+</tr>
+<tr>
+<td class="confluenceTd"> saveFile</td>
+<td class="confluenceTd"> $object, $file </td>
+<td class="confluenceTd"> boolean </td>
+<td class="confluenceTd"> 将本地文件$file上传到$object的位置 </td>
+</tr>
+<tr>
+<td class="confluenceTd"> fileExists </td>
+<td class="confluenceTd"> $object </td>
+<td class="confluenceTd"> boolean </td>
+<td class="confluenceTd"> 检查$object是否存在 </td>
+</tr>
+<tr>
+<td class="confluenceTd"> delete </td>
+<td class="confluenceTd"> $object </td>
+<td class="confluenceTd"> boolean </td>
+<td class="confluenceTd"> 删除$object </td>
+</tr>
+<tr>
+<td class="confluenceTd"> move </td>
+<td class="confluenceTd"> $from, $to </td>
+<td class="confluenceTd"> boolean </td>
+<td class="confluenceTd"> 将Storage上的文件$from移动到$to的位置($to是新的文件名) </td>
+</tr>
+<tr>
+<td class="confluenceTd"> copy </td>
+<td class="confluenceTd"> $from, $to </td>
+<td class="confluenceTd"> boolean </td>
+<td class="confluenceTd"> 将Storage上的文件$from复制到$to的位置($to是新的文件名) </td>
+</tr>
+</tbody></table>
 
 
 四.使用实例
