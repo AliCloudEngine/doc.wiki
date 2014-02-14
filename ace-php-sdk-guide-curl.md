@@ -11,10 +11,28 @@
 ```php
 Alibaba::Curl($url, $method, $data)
 ```
-|| 参数 || 可用值 || 说明 ||
-| $url | string | 字符串型的页面地址 |
-| $method | 'post'\|'get' | 限定为两者之一 |
-| data | array() | 必须为键值对的数组，其中第一维为所传的值 |
+<table><tbody>
+<tr>
+<th> 参数 </th>
+<th> 可用值 </th>
+<th> 说明 </th>
+</tr>
+<tr>
+<td> $url </td>
+<td> string </td>
+<td> 字符串型的页面地址 </td>
+</tr>
+<tr>
+<td> $method </td>
+<td> 'post'|'get' </td>
+<td> 限定为两者之一 </td>
+</tr>
+<tr>
+<td> data </td>
+<td> array() </td>
+<td> 必须为键值对的数组，其中第一维为所传的值 </td>
+</tr>
+</tbody></table>
 
 
 四.使用实例
@@ -53,13 +71,43 @@ CURL SDK最终返回的是Alibaba_Proxy_Http_Response对象。
 该对象是http请求结果、状态等数据的集合。
 
 ## 2) 提供的方法
-|| 方法名 || 返回结果 || 说明 ||
-| success | boolean | 200和300段的http code都被认为成功。\n如果http code不是200/300段或者curl执行错误，也认为失败。 |
-| httpcode | int | http状态码 |
-| errno | int | CURL出错代码 |
-| error | string | 出错原因 |
-| header | string | http应答头 |
-| body | string | http应答主体 |
+<table><tbody>
+<tr>
+<th> 方法名 </th>
+<th> 返回结果 </th>
+<th> 说明 </th>
+</tr>
+<tr>
+<td> success </td>
+<td> boolean </td>
+<td> 200和300段的http code都被认为成功。\n如果http code不是200/300段或者curl执行错误，也认为失败。 </td>
+</tr>
+<tr>
+<td> httpcode </td>
+<td> int </td>
+<td> http状态码 </td>
+</tr>
+<tr>
+<td> errno </td>
+<td> int </td>
+<td> CURL出错代码 </td>
+</tr>
+<tr>
+<td> error </td>
+<td> string </td>
+<td> 出错原因 </td>
+</tr>
+<tr>
+<td> header </td>
+<td> string </td>
+<td> http应答头 </td>
+</tr>
+<tr>
+<td> body </td>
+<td> string </td>
+<td> http应答主体 </td>
+</tr>
+</tbody></table>
 
 ### 2) 示例
 ```php
