@@ -12,6 +12,7 @@ ACE产品Portal： <http://ace.console.aliyun.com>
 - [ACE整体介绍](http://help.aliyun.com/manual?spm=0.0.0.0.fzFTk1&helpId=179)
 - [ACE的应用模板移植](http://help.aliyun.com/manual?spm=0.0.0.0.k735Mv&helpId=311)
 - [Node.js环境](http://help.aliyun.com/manual?spm=0.0.0.0.SjNd1n&helpId=313)
+- [PHP环境](https://github.com/AliCloudEngine/doc/wiki/ACE-PHP-%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83)
 - [云引擎 ACE](http://www.aliyun.com/product/ace/)
 
 文档目录
