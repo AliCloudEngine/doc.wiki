@@ -271,12 +271,12 @@ System.out.println(content_post);
 
 ```bash
 # This is the configuring for logging displayed in the Application Server
-log4j.rootLogger = DEBUG,ace4jOlsLocalAppender
+log4j.rootLogger = INFO,aceAppender
 #ace4j log appender
-log4j.appender.ace4jOlsLocalAppender=com.ace4j.openservices.ace4j.sdk.log4j.Ace4jLogAppender
-log4j.appender.ace4jOlsLocalAppender.layout=org.apache.log4j.PatternLayout
-log4j.appender.ace4jOlsLocalAppender.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss,SSS}%-5p[%-c]%m%n
-log4j.appender.ace4jOlsLocalAppender.Threshold=DEBUG
+log4j.appender.aceAppender=com.alibaba.appengine.api.log.appender.LogAppender
+log4j.appender.aceAppender.layout=org.apache.log4j.PatternLayout
+log4j.appender.aceAppender.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss,SSS}%-5p[%-c]%m%n
+log4j.appender.aceAppender.Threshold=INFO
 ```
 
 完整示例见： [log4j.properties](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/resources/log4j.properties)
