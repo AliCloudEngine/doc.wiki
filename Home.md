@@ -32,7 +32,7 @@ ACE使用文档
 
 ### 开发者资源
 
-* [[Java SDK使用指南|service-and-sdk-usage-of-java]]
+* [[Java SDK使用指南|ace-java-sdk-guide]]
 * [[PHP SDK使用指南|ace-php-sdk-guide-overview]]   
 包含应用如何连接数据库，怎样操作`CURL`等
 * [[PHP 运行环境|ACE-PHP-运行环境]]  
