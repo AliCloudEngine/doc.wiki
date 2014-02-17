@@ -3,11 +3,11 @@ ACE使用文档
 
 [[ace-logo.png|width=128px]]
 
-`Alibaba Cloud Engine`（即**阿里巴巴云引擎**，简称`ACE`）是Alibaba的PAAS平台，是一套完整的可弹性伸缩的网络应用托管环境和解决方案，能够提供应用的线性伸缩、动态扩容以及多种相关服务。阿里云历经多年研发，于2013年7月推出，目前主要面向`Web`应用。
+`Alibaba Cloud Engine`（即**阿里巴巴云引擎**，简称`ACE`）是`Alibaba`的`PAAS`平台，是一套完整的可弹性伸缩的网络应用托管环境和解决方案，能够提供应用的线性伸缩、动态扩容以及多种相关服务。阿里云历经多年研发，于2013年7月推出，目前主要面向`Web`应用。
 
-ACE产品Portal： <http://ace.console.aliyun.com>
+`ACE`的控制台： <http://ace.console.aliyun.com>
 
-更多关于`ACE`的介绍参见阿里云官网上的说明：
+这里是`ACE`用户的开发文档，更多关于`ACE`产品的介绍参见阿里云官网上的说明：
 
 - [ACE整体介绍](http://help.aliyun.com/manual?spm=0.0.0.0.fzFTk1&helpId=179)
 - [ACE的应用模板移植](http://help.aliyun.com/manual?spm=0.0.0.0.k735Mv&helpId=311)
