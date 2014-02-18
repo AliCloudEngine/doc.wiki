@@ -15,7 +15,7 @@
 
 _注: ACE php 提供任意目录和文件写入能力, 但不建议在本地磁盘写文件,_
 
-_任何的本地文件写入修改将视为临时行为,永久性写入请参考[本地读写同步OSS(storage)](https://github.com/AliCloudEngine/doc/wiki/PHP-app-config#wiki-%E6%9C%AC%E5%9C%B0%E8%AF%BB%E5%86%99%E5%90%8C%E6%AD%A5ossstorage)_
+_任何的本地文件写入修改将视为临时行为,永久性写入请参考[本地读写同步OSS(storage)](https://github.com/AliCloudEngine/doc/wiki/php-app-configs#wiki-%E6%9C%AC%E5%9C%B0%E8%AF%BB%E5%86%99%E5%90%8C%E6%AD%A5ossstorage)_
 
 主要参数配置
 ============

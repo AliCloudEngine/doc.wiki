@@ -12,7 +12,7 @@ ACE使用文档
 - [ACE整体介绍](http://help.aliyun.com/manual?spm=0.0.0.0.fzFTk1&helpId=179)
 - [ACE的应用模板移植](http://help.aliyun.com/manual?spm=0.0.0.0.k735Mv&helpId=311)
 - [Node.js环境](http://help.aliyun.com/manual?spm=0.0.0.0.SjNd1n&helpId=313)
-- [PHP环境](https://github.com/AliCloudEngine/doc/wiki/ACE-PHP-%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83)
+- [PHP运行环境](ace-php-runtime)
 - [云引擎 ACE](http://www.aliyun.com/product/ace/)
 
 文档目录
@@ -32,12 +32,13 @@ ACE使用文档
 
 ### 开发者资源
 
-* [[Java SDK使用指南|ace-java-sdk-guide]]
+* [[Java SDK使用指南|ace-java-sdk-guide]]  
+包含应用如何使用数据库、存储、缓存等等
 * [[PHP SDK使用指南|ace-php-sdk-guide-overview]]   
-包含应用如何连接数据库，怎样操作`CURL`等
-* [[PHP 运行环境|ACE-PHP-运行环境]]  
+包含应用如何使用数据库、存储、缓存，怎样操作`CURL`等等
+* [[PHP 运行环境|ace-php-runtime]]  
 `PHP`运行环境说明, 一些参数、服务的配置和限制等
-* [[PHP App Config|PHP-app-config]]  
+* [[PHP App Config|php-app-configs]]  
 包含`PHP`的`rewrite`、目录访问限制、`IP`访问限制、本地读写与`OSS`同步
 
 问题反馈
