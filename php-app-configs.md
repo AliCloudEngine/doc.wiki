@@ -63,8 +63,10 @@ oss_bucket: bucket_name  #请指定用于存储文件bucket
 * 配置网络分布式读写的目录 (路径), 请先在ACE"扩展服务"中创建 storage 服务
 * 单个文件写入最大字节数不超过4MB，超出限制的文件不予写入
 * 支持最多配置10个目录
+* 暂不支持此目录下 rename 操作
+* 暂不支持并发读写, 需要自行解决读写一致性问题
 ```
-ossprefix:  #请指定本地映射的目录路径，前缀必须为/ace/app
-    - /ace/app/webroot/wp-content/
+ossprefix:  
+    - /ace/app/webroot/wp-content/ # 填写绝对路径, ACE 上的代码目录以 /ace/app 做为绝对路径
     - /ace/app/webroot/wp-admin/
 ```
