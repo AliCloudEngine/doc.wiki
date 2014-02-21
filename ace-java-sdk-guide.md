@@ -77,7 +77,7 @@ FetchUrlService fetchUrlService = FetchUrlServiceFactory.getFetchUrlService();
 #### 使用
 
 - 使用示例参见： [FetchUrlServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/FetchUrlServiceDemo.java)
-- `FetchUrlServiceDemo`的接口文档详见`JavaDoc`： [FetchUrlServiceDemo](http://alicloudengine.github.io/doc/java-api/1.2.0/com/alibaba/appengine/api/fetchurl/FetchUrlService.html)
+- `FetchUrlServiceDemo`的接口文档详见`JavaDoc`： [FetchUrlService](http://alicloudengine.github.io/doc/java-api/1.2.0/com/alibaba/appengine/api/fetchurl/FetchUrlService.html)
 
 使用自己分配服务实例
 ----------------------------
