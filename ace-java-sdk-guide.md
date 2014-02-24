@@ -112,12 +112,12 @@ cache.foo.password=passwd2
 | 服务类型 | 属性 | 含义 | 必选？ | 备注 |
 | ----- | ----- | ----- | ----- | ----- |
 | cache | | | | 购买的`OCS`实例 |
-| | host  | OCS Server地址 | 是 | |
-| | port  | OCS Server端口 | 是 | |
+| | host  | `OCS Server`地址 | 是 | |
+| | port  | `OCS Server`端口 | 是 | |
 | | username  | 用户名 | 是 | |
 | | password  | 密码 | 是 | |
 | store  | | | | 购买的`OSS`实例 |
-| | endpoint | OSS endpoint | 否 | 缺省是`http://oss.aliyuncs.com` |
+| | endpoint | `OSS endpoint` | 否 | 缺省是`http://oss.aliyuncs.com` |
 | | accessKeyId | | 是 | |
 | | accessKeySecret | | 是 | |
 | | bucketName | bucket名 | 是 | |
