@@ -120,7 +120,7 @@ cache.foo.password=passwd2
 | | endpoint | OSS endpoint | 否 | 缺省是`http://oss.aliyuncs.com` |
 | | accessKeyId | | 是 | |
 | | accessKeySecret | | 是 | |
-| | bucket | bucket名 | 是 | |
+| | bucketName | bucket名 | 是 | |
 
 更多信息
 -----------------------------
