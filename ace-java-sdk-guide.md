@@ -99,10 +99,9 @@ FetchUrlService fetchUrlService = FetchUrlServiceFactory.getFetchUrlService();
 
 ```bash
 # KV的格式： <服务类型>.<别名>.<属性名>=<属性值>
-cache.foo.host=ocs.example.com
-cache.foo.port=11211
-cache.foo.username=user2
-cache.foo.password=passwd2
+store.foo.accessKeyId=ABC123XYZ
+store.foo.accessKeySecret=ABC123XYZ
+store.foo.bucketName=bucket1
 ```
 
 ### 服务实例配置的属性说明
@@ -111,11 +110,6 @@ cache.foo.password=passwd2
 
 | 服务类型 | 属性 | 含义 | 必选？ | 备注 |
 | ----- | ----- | ----- | ----- | ----- |
-| cache | | | | 购买的`OCS`实例 |
-| | host  | `OCS Server`地址 | 是 | |
-| | port  | `OCS Server`端口 | 是 | |
-| | username  | 用户名 | 是 | |
-| | password  | 密码 | 是 | |
 | store  | | | | 购买的`OSS`实例 |
 | | endpoint | `OSS endpoint` | 否 | 缺省是`http://oss.aliyuncs.com` |
 | | accessKeyId | | 是 | |
