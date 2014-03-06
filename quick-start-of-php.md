@@ -211,3 +211,6 @@ var_dump($res);
 echo '删除:';
 $res = $storage ->delete("_the_test_case_key_1");
 ```
+
+------------
+进一步了解SDK的使用请猛击：[[SDK总览|ace-php-sdk-guide-overview]]
