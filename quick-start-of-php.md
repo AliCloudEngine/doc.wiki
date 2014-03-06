@@ -28,7 +28,7 @@ PHP应用快速开发指南
 
 上传代码
 =====================
-[再也不会莫名崩溃，**现在开始，告别灾难**，珍惜生命，珍爱代码](ace-use-subversion)
+[点这里：再也不会莫名崩溃，**现在开始，告别灾难**，珍惜生命，珍爱代码](ace-use-subversion)
 
 在创建好版本后, 您可以使用任意`svn`工具上传代码, 对于`Windows`用户, 可以使用`TortoiseSVN`, 下载地址: <http://tortoisesvn.net/downloads.zh.html>, 安装完成后, 创建一个空目录, 右击鼠标导出(`SVN Checkout`)：  
 [[15-svn-co.png|width=256px]]
