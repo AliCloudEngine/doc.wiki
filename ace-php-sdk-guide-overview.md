@@ -4,7 +4,6 @@ ACE PHP SDK使用指南
 文档目录
 ----------------------
 1. 导览
-2. [[ACE关系型数据库服务|ace-php-sdk-guide-mysql]]
 3. [[ACE持久存储服务|ace-php-sdk-guide-storage]]
 4. [[ACE缓存服务|ace-php-sdk-guide-cache]]
 5. [[ACE页面抓取服务|ace-php-sdk-guide-curl]]
@@ -25,11 +24,10 @@ $mysql   = Alibaba::Mysql();
 二.传参
 ----------------------
 有的SDK模块允许在获取实例时传参，有的允许在使用时传参。
-以OSS和RDS为例：
+以OSS为例：
 
 ```php
 $storage = Alibaba::Storage('从控制台设置的别名');
-$mysql   = Alibaba::Mysql('mysql');
 ```
 
 这里的参数可以传也可以省略，开放存储如果不传参，则会使用默认值进行连接。
