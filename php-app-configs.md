@@ -26,6 +26,7 @@ rewrite:
 ```
 
 特殊应用,如: wordpress
+* tryuri 不支持正则表达式,只有路径和入口, 请不要写成类似 rewrite 格式
 ```
 tryuri:
     - path: / #如果你的 blog在 /wp下, 请配置 /wp
