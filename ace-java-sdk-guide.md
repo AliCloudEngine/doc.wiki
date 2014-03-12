@@ -99,9 +99,9 @@ FetchUrlService fetchUrlService = FetchUrlServiceFactory.getFetchUrlService();
 
 ```bash
 # KV的格式： <服务类型>.<别名>.<属性名>=<属性值>
-store.foo.accessKeyId=ABC123XYZ
-store.foo.accessKeySecret=ABC123XYZ
-store.foo.bucketName=bucket1
+oss.foo.accessKeyId=ABC123XYZ
+oss.foo.accessKeySecret=ABC123XYZ
+oss.foo.bucketName=bucket1
 ```
 
 ### 服务实例配置的属性说明
@@ -110,11 +110,16 @@ store.foo.bucketName=bucket1
 
 | 服务类型 | 属性 | 含义 | 必选？ | 备注 |
 | ----- | ----- | ----- | ----- | ----- |
-| store  | | | | 购买的`OSS`实例 |
-| | endpoint | `OSS endpoint` | 否 | 缺省是`http://oss.aliyuncs.com` |
+| oss  | | | | 购买的`OSS`实例 |
+| | endpoint | `OSS endpoint` | 否 | 缺省是`http://oss-internal.aliyuncs.com` |
 | | accessKeyId | | 是 | |
 | | accessKeySecret | | 是 | |
 | | bucketName | bucket名 | 是 | |
+| ocs | | | |
+| | host | `OCS`地址 | 是 | |
+| | port | 端口 | 是 | |
+| | username | 用户名 | 是 | |
+| | password | 密码 | 是 | |
 
 更多信息
 -----------------------------
