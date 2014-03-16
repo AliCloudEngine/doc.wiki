@@ -34,6 +34,7 @@ ACE使用文档
 
 * [[Java SDK使用指南|ace-java-sdk-guide]]  
 包含应用如何使用数据库、存储、缓存等等
+* [Java SDK API docs](http://alicloudengine.github.io/doc/apidocs)
 * [[PHP SDK使用指南|ace-php-sdk-guide-overview]]   
 包含应用如何使用数据库、存储、缓存，怎样操作`CURL`等等
 * [[PHP 运行环境|ace-php-runtime]]  
