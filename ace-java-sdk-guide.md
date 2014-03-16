@@ -42,7 +42,7 @@ cacheService2.put("k2", "v2");
 #### 使用
 
 - 使用示例参见： [CacheServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/CacheServiceDemo.java)
-- `CacheService`的接口文档详见`JavaDoc`： [CacheService](http://alicloudengine.github.io/doc/java-api/1.2.0/com/alibaba/appengine/api/cache/CacheService.html)
+- `CacheService`的接口文档详见`JavaDoc`： [CacheService](http://alicloudengine.github.io/doc/apidocs/1.4.5/com/alibaba/appengine/api/cache/CacheService.html)
 
 ### Store服务(存储)
 
@@ -62,7 +62,7 @@ StoreService storeService2 = StoreServiceFactory.getStoreService("namespace2");
 #### 使用
 
 - 使用示例参见： [StoreServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/StoreServiceDemo.java)
-- `StoreService`的接口文档详见`JavaDoc`： [StoreService](http://alicloudengine.github.io/doc/java-api/1.2.0/com/alibaba/appengine/api/store/StoreService.html)
+- `StoreService`的接口文档详见`JavaDoc`： [StoreService](http://alicloudengine.github.io/doc/apidocs/1.4.5/com/alibaba/appengine/api/store/StoreService.html)
 
 ### FetchUrl服务
 
@@ -77,7 +77,7 @@ FetchUrlService fetchUrlService = FetchUrlServiceFactory.getFetchUrlService();
 #### 使用
 
 - 使用示例参见： [FetchUrlServiceDemo.java](https://github.com/AliCloudEngine/ace-java-demo/blob/master/src/main/java/ace/demo/service/FetchUrlServiceDemo.java)
-- `FetchUrlServiceDemo`的接口文档详见`JavaDoc`： [FetchUrlService](http://alicloudengine.github.io/doc/java-api/1.2.0/com/alibaba/appengine/api/fetchurl/FetchUrlService.html)
+- `FetchUrlServiceDemo`的接口文档详见`JavaDoc`： [FetchUrlService](http://alicloudengine.github.io/doc/apidocs/1.4.5/com/alibaba/appengine/api/fetchurl/FetchUrlService.html)
 
 使用自己分配服务实例
 ----------------------------
