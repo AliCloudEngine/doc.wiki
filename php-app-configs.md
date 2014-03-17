@@ -76,6 +76,7 @@ oss_bucket: bucket_name  #请指定用于存储文件bucket
 * 支持最多配置10个目录
 * 暂不支持配置目录下对子目录的 rename 操作
 * 暂不支持并发读写, 需要自行解决读写一致性问题
+* 在所配置的 OSS(storage) bucket 下会生成同路径的文件夹和文件, 请勿删除和修改
 ```
 ossprefix:  
     - /ace/app/webroot/wp-content/ # 填写绝对路径, ACE 上的代码目录以 /ace/app 做为绝对路径
