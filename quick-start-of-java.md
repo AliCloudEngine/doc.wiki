@@ -228,10 +228,10 @@ System.out.println(content_get);
 
 // POST方法
 Map parameters=new HashMap();                
-parameter.put("a", "aaa");    
-parameter.put("b", "bbb");
-parameter.put("c", "ccc"); 
-parameter.put("d", "ddd");
+parameters.put("a", "aaa");    
+parameters.put("b", "bbb");
+parameters.put("c", "ccc"); 
+parameters.put("d", "ddd");
 String content_post  = fetchUrlService.post("http://www.taobao.com",parameters);  
 System.out.println(content_post);  
 ```
