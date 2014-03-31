@@ -39,7 +39,7 @@ Java应用快速开发指南
 <dependency>
       <groupId>com.alibaba.appengine</groupId>
       <artifactId>services-api</artifactId>
-      <version>1.0.1</version>
+      <version>1.4.2</version>
       <scope>provided</scope>
 </dependency>
 ```  
