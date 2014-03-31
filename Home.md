@@ -32,14 +32,14 @@ ACE使用文档
 
 ### 开发者资源
 
-* [[Java SDK使用指南|ace-java-sdk-guide]]  
+* [[Java SDK使用指南|service-and-sdk-usage-of-java]]  
 包含应用如何使用数据库、存储、缓存等等
 * [Java SDK API文档](http://alicloudengine.github.io/doc/apidocs)
 * [[PHP SDK使用指南|ace-php-sdk-guide-overview]]   
 包含应用如何使用数据库、存储、缓存，怎样操作`CURL`等等
 * [[PHP运行环境|ace-php-runtime]]  
 `PHP`运行环境说明, 一些参数、服务的配置和限制等
-* [[PHP应用Config|php-app-configs]]  
+* [[PHP应用Config|PHP-app-config]]  
 包含`PHP`的`rewrite`、目录访问限制、`IP`访问限制、本地读写与`OSS`同步
 * [[FAQ|ace-faq]]
 
