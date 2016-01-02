@@ -1,23 +1,24 @@
-PHP的webroot说明
-====================
-# webroot目录存在的意义
-只有在webroot下的文件才能被**浏览器**访问。<br>
-在webroot以外的目录，均无法被浏览器访问，**包括重定向**。也就是说，在webroot以外的目录都是安全的，不能直接被用户获取，当存放隐私数据时特别有效。<br>
-通常，在使用单入口方式编码时，我们可以把index.php放到webroot下，其他代码文件放到和webroot平级的其他目录下。<br>
+:raising_hand:    
+`ACE`所有文档**迁移**到阿里云帮助中心上维护更新。    
+访问地址 <https://help.aliyun.com/product/8314992_ace.html>
 
-# 单入口程序概述
-指在同一个应用程序中，访问者仅可以通过相同的一个文件来使用整个应用程序的功能。这个文件称作“入口文件”，而这种结构的应用程序整体就称作“单入口应用程序”。<br>
-一般而言，在单入口程序中，入口文件都是通过传入的参数（GET或POST）来判断应该执行的程序，并转向到该程序来执行。
-## 优点
-1. 单入口程序安全性提高。多入口程序很容易造成安全配置和管理的混乱，而单入口程序可以统一使用相同的安全配置，从管理和配置上提高了应用程序的安全性。
-2. 全局配置、权限控制等更简单。
-3. 有利于UrlRewrite伪静态的实现。
+本仓库不再更新！
 
-## 单入口程序须知
-1. 单入口程序是一个整体的应用程序，也就是该程序的范围，应该是入口文件能够访问（转向）的极限。
-2. 入口程序通常用在中小型规模的应用程序（百万访问级以下）中，如果是大型应用程序（千万访问级），可以通过多个入口文件的方式来更好的规划系统架构。
-3. 建议初学者彻底放弃多入口文件的做法。
-4. 入口文件是一切程序的入口
+ACE文档
+===========================
 
-# 支持单入口路由的框架
-Laravel、Phalcon、Symfony2、PWFramework、Yii、ZendFramework、ThinkPHP等。
+- ACE产品文档：<https://help.aliyun.com/product/8314992_ace.html>
+- SDK文档：
+    - Java <https://help.aliyun.com/document_detail/ace/sdk/java/intro.html>
+    - PHP <https://help.aliyun.com/document_detail/ace/sdk/php/intro.html>
+    - NodeJS <https://help.aliyun.com/document_detail/ace/sdk/nodejs/cache.html>
+    - Python <https://help.aliyun.com/document_detail/ace/sdk/python/preface.html>
+- OpenAPI文档： <https://help.aliyun.com/document_detail/ace/openapi/brief-introduction.html>
+
+产品支持 & 反馈
+----------------------
+
+如有关于`ACE`的任何问题欢迎反馈：
+
+- 通过产品支持[旺旺](http://www.taobao.com/wangwang/)群，群号： `1016033632`
+- 通过[阿里云论坛](http://bbs.yunos.com/thread.php?fid=50)

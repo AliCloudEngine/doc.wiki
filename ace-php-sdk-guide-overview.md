@@ -1,42 +1,24 @@
-ACE PHP SDK使用指南
-=====================
+:raising_hand:    
+`ACE`所有文档**迁移**到阿里云帮助中心上维护更新。    
+访问地址 <https://help.aliyun.com/product/8314992_ace.html>
 
-文档目录
-----------------------
-1. 导览
-3. [[ACE持久存储服务|ace-php-sdk-guide-storage]]
-4. [[ACE缓存服务|ace-php-sdk-guide-cache]]
-5. [[ACE页面抓取服务|ace-php-sdk-guide-curl]]
+本仓库不再更新！
 
-一.总入口
-----------------------
+ACE文档
+===========================
 
-类Alibaba为所有ACE PHP SDK的总入口。
-通过 Alibaba::应用SDK名 来初始化相关SDK。
+- ACE产品文档：<https://help.aliyun.com/product/8314992_ace.html>
+- SDK文档：
+    - Java <https://help.aliyun.com/document_detail/ace/sdk/java/intro.html>
+    - PHP <https://help.aliyun.com/document_detail/ace/sdk/php/intro.html>
+    - NodeJS <https://help.aliyun.com/document_detail/ace/sdk/nodejs/cache.html>
+    - Python <https://help.aliyun.com/document_detail/ace/sdk/python/preface.html>
+- OpenAPI文档： <https://help.aliyun.com/document_detail/ace/openapi/brief-introduction.html>
 
-以开发存储和数据库为例：
-```php
-$storage = Alibaba::Storage('从控制台设置的别名');
-$mysql   = Alibaba::Mysql();
-```
-所有ACE PHP SDK的模块调用方式都可以用以上方式完成。
-
-二.传参
-----------------------
-有的SDK模块允许在获取实例时传参，有的允许在使用时传参。
-以OSS为例：
-
-```php
-$storage = Alibaba::Storage('从控制台设置的别名');
-```
-
-这里的参数可以传也可以省略，开放存储如果不传参，则会使用默认值进行连接。
-数据库SDK如果不传参则默认返回mysqli的实例。
-如果传入mysql则返回mysql的连接句柄。
-
-当然，具体情况详见相关模块的细节。
-
-三.调用接口取得SDK模块的返回值
+产品支持 & 反馈
 ----------------------
 
-不同的SDK模块的返回值是不一样的，具体返回值详见相关模块文档。
+如有关于`ACE`的任何问题欢迎反馈：
+
+- 通过产品支持[旺旺](http://www.taobao.com/wangwang/)群，群号： `1016033632`
+- 通过[阿里云论坛](http://bbs.yunos.com/thread.php?fid=50)

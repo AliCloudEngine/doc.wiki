@@ -1,42 +1,24 @@
-扩展服务简介
-======================
+:raising_hand:    
+`ACE`所有文档**迁移**到阿里云帮助中心上维护更新。    
+访问地址 <https://help.aliyun.com/product/8314992_ace.html>
 
-分布式Session
------------------------
+本仓库不再更新！
 
-基于阿里云开放缓存服务（`OCS`）的分布式`Session`空间，用以解决集群模式下多个实例的`Session`共享问题。开发者使用分布式`Session`无需在代码中特别做适配，`ACE`在运行环境的容器层做了自动转换。
- 
-数据库（MySQL）
------------------------
+ACE文档
+===========================
 
-基于阿里云的关系型数据库服务（`RDS`），实例为共享型`MySQL 5.1`，限制创建一个数据库，支持最大连接数`10`个，存储空间`1GB`。
- 
-缓存（Cache）
------------------------
+- ACE产品文档：<https://help.aliyun.com/product/8314992_ace.html>
+- SDK文档：
+    - Java <https://help.aliyun.com/document_detail/ace/sdk/java/intro.html>
+    - PHP <https://help.aliyun.com/document_detail/ace/sdk/php/intro.html>
+    - NodeJS <https://help.aliyun.com/document_detail/ace/sdk/nodejs/cache.html>
+    - Python <https://help.aliyun.com/document_detail/ace/sdk/python/preface.html>
+- OpenAPI文档： <https://help.aliyun.com/document_detail/ace/openapi/brief-introduction.html>
 
-基于阿里云开放缓存服务（`OCS`），提供分布式缓存功能，用于高效地读写小型数据。是保障集群模式下多个实例之间临时数据共享型和一致性的方案之一。支持`Memcached`协议。
+产品支持 & 反馈
+----------------------
 
-开发者需要可以在`ACE`控制台创建缓存空间，然后在代码中使用`SDK`提供的接口进行数据的读写。
+如有关于`ACE`的任何问题欢迎反馈：
 
-`ACE`控制台创建的缓存服务不支持管控功能，若您需要完整的缓存服务管控功能，可在阿里云官网[开通`OCS`](http://www.aliyun.com/product/ocs/)，在`ACE`中配置使用，详细对应语言的`SDK`使用文档。
- 
-存储（Storage）
------------------------
-
-基于阿里云的开放存储服务（`OSS`），提供分布式文件存储功能，用于持久化存储较大型的文件，提供`Restful`风格的访问接口。其存储具有大容量、高可靠、支持高并发的特性。
-
-开发者需要先在`ACE`控制台创建存储空间，然后在代码中使用`SDK`提供的接口进行读、写、删除、拷贝等操作。
-
-`ACE`控制台仅提供5个存储空间且不支持管控功能，若您需要完整的存储服务管控功能，可在阿里云官网[开通`OSS`](http://www.aliyun.com/product/oss)，在`ACE`中配置使用，详细对应语言的`SDK`使用文档。
- 
-定时任务（Cron）
------------------------
-
-`ACE`提供的扩展服务之一，提供分布式定时触发请求的功能，开发者先定义好触发的URL和时间规则，系统会在符合规则的时间点自动请求指定的`URL`。
-目前仅支持`HTTP`协议的`GET`方式的请求，仅支持通过控制台定义定时任务。
- 
-页面抓取（FetcheURL）
------------------------
-
-`ACE`提供的扩展服务之一，提供分布式远程网页抓取功能，用来抓取远程的`HTTP`网页。
-开发者在代码中使用`SDK`提供的方法来使用该服务。
+- 通过产品支持[旺旺](http://www.taobao.com/wangwang/)群，群号： `1016033632`
+- 通过[阿里云论坛](http://bbs.yunos.com/thread.php?fid=50)

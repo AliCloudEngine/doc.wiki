@@ -1,18 +1,24 @@
-现在开始，告别灾难
-===================================
+:raising_hand:    
+`ACE`所有文档**迁移**到阿里云帮助中心上维护更新。    
+访问地址 <https://help.aliyun.com/product/8314992_ace.html>
 
-解决冲突， 避免致命错误。
-----------------
-在多人开发的时候，如果修改了同一个文件的同一处代码又有出入的时候，会产生冲突。
-我们可以通过SVN工具解决冲突，比较两个人修改的不同之处来解决。
-如果使用FTP，则后果是前一个人的修改被后提交的人直接覆盖，这将出现我们无法预期的后果，很可能是一个致命的灾难。
+本仓库不再更新！
 
-原子更新，不会出现半个文件。
-----------------
-当我们使用FTP作为文件管理工具的时候，如果FTP文件崩溃则有可能造成一批文件中的若干个文件没有成功上传，也有可能造成一个文件只被传了一部分，最终导致页面直接出错（甚至有可能出现程序运行一半但是在数据库中写入了脏数据导致后面代码成功上传后仍然走不通流程）。
-而通过SVN管理时，这一批文件的一次完整的提交则为一个“版本”，一个版本只能被完整的提交成功或者失败。这种情况下，我们不可能出现只提交了一部分文件或者一个文件的一部分，不会造成文件依赖时的版本不匹配，从而避免灾难。
+ACE文档
+===========================
 
-免输密码
-----------------
-使用SVN管理代码时，可以在TortoiseSVN中记录密码，这样使用的时候就能方便地提交代码了。
-输入密码只需要一次即可，与使用FTP的管理工具一样。
+- ACE产品文档：<https://help.aliyun.com/product/8314992_ace.html>
+- SDK文档：
+    - Java <https://help.aliyun.com/document_detail/ace/sdk/java/intro.html>
+    - PHP <https://help.aliyun.com/document_detail/ace/sdk/php/intro.html>
+    - NodeJS <https://help.aliyun.com/document_detail/ace/sdk/nodejs/cache.html>
+    - Python <https://help.aliyun.com/document_detail/ace/sdk/python/preface.html>
+- OpenAPI文档： <https://help.aliyun.com/document_detail/ace/openapi/brief-introduction.html>
+
+产品支持 & 反馈
+----------------------
+
+如有关于`ACE`的任何问题欢迎反馈：
+
+- 通过产品支持[旺旺](http://www.taobao.com/wangwang/)群，群号： `1016033632`
+- 通过[阿里云论坛](http://bbs.yunos.com/thread.php?fid=50)
